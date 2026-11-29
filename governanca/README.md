@@ -12,7 +12,7 @@ antiga do arquivo inteiro. `guarda.py` são as duas travas (CLAUDE.md, regra 13)
 | Trava | O que faz |
 |---|---|
 | **1 · caixa de entrada** | O Cowork não grava o Diário: escreve na `Diário — caixa de entrada do Cowork.md` (raiz do Drive). O `guarda.py` junta as entradas no topo da Linha do tempo e no cabeçalho "Última atualização", sem duplicar linha que já está lá, e esvazia a caixa |
-| **2 · cópia com alarme** | Os 4 documentos da raiz e a caixa vão para o repositório **local** `C:\Users\ricar\Documents\GitHub\governanca-copias` (sem remoto), um commit por mudança. Diário com data voltando no tempo ou encolhendo mais de 5% (os outros, 20%): a cópia boa fica, a junção não roda, aviso do Windows e a primeira linha do hook |
+| **2 · cópia com alarme** | Os 4 documentos da raiz e a caixa vão para o repositório **local** `C:\Users\ricar\Documents\GitHub\grupo-humanidade\governanca-copias` (sem remoto), um commit por mudança. Diário com data voltando no tempo ou encolhendo mais de 5% (os outros, 20%): a cópia boa fica, a junção não roda, aviso do Windows e a primeira linha do hook |
 
 **Quando roda:** no início de toda sessão do Claude Code (hook `C:\Users\ricar\Meu Drive\Grupo Humanidade\.claude\governanca-check.sh`, parte 0)
 e de hora em hora pela tarefa do Windows **"Governança — guarda"** (`pythonw`, sem janela; saída em
